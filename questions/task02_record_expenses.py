@@ -28,13 +28,10 @@ expenses = [
 # Membuat list kosong untuk menampung seluruh data pengeluaran (berisi kumpulan dictionary)
 expenses = []
 
-# Meminta user menentukan berapa banyak pengeluaran yang ingin dicatat (fleksibel: bisa 1, 2, 3, 10, dst.)
-total_expenses = int(input("How many expenses do you want to record? "))
-
-# Menggunakan perulangan for sebanyak angka yang dimasukkan user pada total_expenses
-for i in range(total_expenses):
+# Menggunakan perulangan for dengan range(5) untuk meminta input tepat sebanyak 5 kali (indeks 0 sampai 4)
+for i in range(5):
     # Menampilkan nomor urut pengeluaran yang sedang diisi (i + 1 agar mulai dari 1, bukan 0)
-    print(f"\n--- Expense {i + 1} of {total_expenses} ---")
+    print(f"\n--- Expense {i + 1} ---")
 
     # Meminta input kategori pengeluaran dan menghapus spasi berlebih di awal/akhir
     category = input("Enter category: ").strip()
@@ -51,6 +48,6 @@ for i in range(total_expenses):
     # Menambahkan dictionary pengeluaran tersebut ke dalam list expenses menggunakan .append()
     expenses.append(expense_item)
 
-# Setelah perulangan selesai (habis), tampilkan seluruh data yang sudah dicatat lalu program otomatis keluar (exit)
+# Setelah ke-5 data selesai dimasukkan, tampilkan seluruh isi list expenses
 print("\nRecorded Expenses:")
 print(expenses)
