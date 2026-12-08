@@ -35,3 +35,14 @@ expenses = [
 ]
 
 # Write your solution below
+
+# Membuka file "data/expenses.txt" dengan mode "w" (write / tulis baru) dan encoding utf-8
+# Menggunakan 'with' agar file otomatis ditutup dengan aman setelah selesai ditulis
+with open("data/expenses.txt", "w", encoding="utf-8") as file:
+    # Melakukan perulangan untuk mengambil setiap dictionary pengeluaran di dalam list expenses
+    for expense in expenses:
+        # Menulis satu baris berformat "category,amount" diikuti "\n" (enter) agar tiap data berada di baris baru
+        file.write(f"{expense['category']},{expense['amount']}\n")
+
+# Menampilkan pesan konfirmasi setelah proses penyimpanan ke file selesai
+print("Expenses successfully saved.")
