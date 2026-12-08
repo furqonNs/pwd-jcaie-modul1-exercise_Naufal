@@ -29,3 +29,15 @@ expenses = [
 ]
 
 # Write your solution below
+
+# Mencetak header tabel dengan perataan lebar kolom (<4 = rata kiri lebar 4, <26 = rata kiri lebar 26)
+print(f"{'No':<4}{'Category':<26}{'Amount'}\n")
+
+# Melakukan perulangan dengan enumerate(..., start=1) agar mendapatkan nomor urut mulai dari 1 sekaligus isi tiap dictionary
+for index, expense in enumerate(expenses, start=1):
+    # Mengambil nilai kategori dan nominal dari dictionary saat ini berdasarkan key-nya
+    category = expense["category"]
+    amount = expense["amount"]
+
+    # Mencetak satu baris data dengan lebar kolom yang sama persis dengan header agar lurus ke bawah
+    print(f"{index:<4}{category:<26}{amount}")
